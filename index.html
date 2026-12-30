@@ -86,52 +86,19 @@
     .room-tab { min-height: 42px; border: 2px solid #E0E0E0; background: #fff; border-radius: 12px; font-size: 0.84rem; font-weight: 700; cursor: pointer; }
     .room-tab.active { background: #E0F7FA; border-color: var(--primary); color: #00796B; }
 
-    /* 場景圖容器 */
-    .map-frame {
-      background: #F4FAF9;
-      border: 3px solid #81D8D0;
-      border-radius: 16px;
-      overflow: hidden;
-      position: relative;
-    }
+    .map-frame { background: #F4FAF9; border: 3px solid #81D8D0; border-radius: 16px; overflow: hidden; position: relative; }
     svg.floorplan { width: 100%; height: auto; display: block; touch-action: manipulation; }
     .station-node { cursor: pointer; }
     .station-node:hover { filter: brightness(1.06); }
     .player-group { transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1); }
 
-    .map-hud {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
-      padding: 10px 12px;
-      background: #FFFFFF;
-      border-top: 2px solid #E0F2F1;
-      flex-wrap: wrap;
-    }
+    .map-hud { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 10px 12px; background: #FFFFFF; border-top: 2px solid #E0F2F1; flex-wrap: wrap; }
     .hud-info { font-size: 0.85rem; font-weight: 700; color: #263238; }
-    .dpad { display: grid; grid-template-columns: repeat(3, 36px); gap: 4px; }
-    .dpad button {
-      height: 32px; border-radius: 8px; border: 1.5px solid #B2DFDB;
-      background: #E0F7FA; color: #00695C; font-weight: 900; cursor: pointer;
-    }
-    .dpad .empty { visibility: hidden; }
 
-    /* 任務面板（走到站點後顯示） */
-    .task-dock {
-      margin-top: 10px;
-      background: #FFF9E6;
-      border: 2px solid var(--accent);
-      border-radius: 16px;
-      padding: 12px 14px;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
+    .task-dock { margin-top: 10px; background: #FFF9E6; border: 2px solid var(--accent); border-radius: 16px; padding: 12px 14px; display: flex; flex-direction: column; gap: 8px; }
     .task-dock-head { display: flex; justify-content: space-between; align-items: center; font-weight: 900; color: #9C5700; }
     .task-dock-body { font-size: 0.88rem; color: #455A64; line-height: 1.5; }
 
-    /* 第二關十組 */
     .group-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
     .group-card { background: #fff; border: 2px solid #E0E0E0; border-radius: 16px; padding: 12px 10px; display: flex; flex-direction: column; align-items: center; gap: 6px; }
     .group-avatar { width: 100%; max-width: 128px; aspect-ratio: 1; border-radius: 16px; overflow: hidden; border: 2px solid var(--primary); }
@@ -143,19 +110,12 @@
     .mini-btn.done { background: var(--success-bg); border-color: #66BB6A; color: var(--success); }
     .mini-btn.missed { background: #FFF8E1; border-color: #FFB300; color: #8D6E63; }
 
-    /* 結算 */
     .passbook { background: #FFF9E6; border: 3px solid var(--accent); border-radius: 20px; padding: 16px; }
     .score-row { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px dashed #E0C070; font-size: 0.94rem; }
     .score-row.total { border-bottom: none; font-size: 1.18rem; font-weight: 900; color: #D84315; }
-    .progress-wrap { background: #ECEFF1; border-radius: 99px; height: 16px; overflow: hidden; margin: 8px 0; }
-    .progress-bar { background: linear-gradient(90deg, #5BC0BE, #FFD166); height: 100%; width: 0%; transition: width 0.4s; }
     .ledger-list { max-height: 200px; overflow-y: auto; background: #fff; border: 1px solid #EEE; border-radius: 12px; padding: 6px 10px; }
     .ledger-item { display: flex; justify-content: space-between; font-size: 0.84rem; padding: 6px 0; border-bottom: 1px solid #F3F3F3; }
 
-    /* 彈窗 */
-    .modal-bg { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.55); z-index: 200; align-items: center; justify-content: center; padding: 14px; }
-    .modal-bg.active { display: flex; }
-    .modal-box { background: #fff; border-radius: 22px; width: 100%; max-width: 440px; padding: 20px 16px; max-height: 90vh; overflow-y: auto; }
     .modal-tag { display: inline-block; background: #E0F2F1; color: #00695C; font-size: 0.78rem; font-weight: 900; padding: 4px 10px; border-radius: 99px; margin-bottom: 8px; }
     .modal-q { font-size: 1.04rem; font-weight: 900; line-height: 1.5; margin-bottom: 12px; }
     .opt-list { display: flex; flex-direction: column; gap: 8px; }
@@ -174,7 +134,7 @@
     #player-marker.holding { cursor: grabbing; transition: none; filter: drop-shadow(0 6px 4px rgba(0,0,0,.35)); }
     .station-node.target { filter: drop-shadow(0 0 8px #FF9800); }
     .map-frame { user-select: none; -webkit-user-select: none; }
-    /* ===== 左右雙欄版面 ===== */
+
     #screen-game { max-width: 1100px; padding: 10px 10px 20px; }
     .play-area { display: grid; grid-template-columns: 1fr; gap: 10px; align-items: start; }
     .side-col { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
@@ -209,7 +169,6 @@
   </header>
   <div class="toast" id="toast"></div>
 
-  <!-- 首頁 -->
   <main class="screen active" id="screen-login">
     <section class="card hero-card">
       <h1>快樂崇德志工</h1>
@@ -228,30 +187,27 @@
     </section>
   </main>
 
-  <!-- 遊戲主畫面 -->
   <main class="screen" id="screen-game">
     <div class="stage-tabs">
       <button type="button" class="stage-tab active" id="tab-s1" onclick="switchStage(1)">第一關：場景地圖 (<span id="s1-prog">0</span>/15)</button>
       <button type="button" class="stage-tab" id="tab-s2" onclick="switchStage(2)">第二關：法會十組 (<span id="s2-prog">0</span>/30)</button>
     </div>
 
-    <!-- 第一關：場景圖 -->
     <div class="play-area" id="play-area">
       <div class="map-col">
         <section class="card" id="panel-s1" style="padding:10px;">
           <div class="room-tabs">
-        <button type="button" class="room-tab active" onclick="switchRoom('廚房', this)">廚房</button>
-        <button type="button" class="room-tab" onclick="switchRoom('佛堂', this)">佛堂</button>
-        <button type="button" class="room-tab" onclick="switchRoom('文書室', this)">文書室</button>
-        <button type="button" class="room-tab" onclick="switchRoom('活動場地', this)">活動場地</button>
-      </div>
-
-      <div class="map-frame">
-        <svg class="floorplan" id="floorplan-svg" viewBox="0 0 360 420" aria-label="場景地圖">
-          <g id="map-decor"></g>
-          <g id="map-stations"></g>
-          <g id="player-marker" class="player-group" transform="translate(320, 392)"></g>
-        </svg>
+            <button type="button" class="room-tab active" onclick="switchRoom('廚房', this)">廚房</button>
+            <button type="button" class="room-tab" onclick="switchRoom('佛堂', this)">佛堂</button>
+            <button type="button" class="room-tab" onclick="switchRoom('文書室', this)">文書室</button>
+            <button type="button" class="room-tab" onclick="switchRoom('活動場地', this)">活動場地</button>
+          </div>
+          <div class="map-frame">
+            <svg class="floorplan" id="floorplan-svg" viewBox="0 0 360 420" aria-label="場景地圖">
+              <g id="map-decor"></g>
+              <g id="map-stations"></g>
+              <g id="player-marker" class="player-group" transform="translate(320, 392)"></g>
+            </svg>
           </div>
           <div class="map-tools" aria-label="地圖控制">
             <button type="button" onclick="zoomMap(0.8)" aria-label="放大">＋</button>
@@ -262,29 +218,29 @@
           <div class="hud-info" id="hud-status">👆 按住小志工拖到物品旁，放開就接任務</div>
         </section>
         <section id="panel-s2" style="display:none; flex-direction:column; gap:12px;">
-      <div class="card" style="padding:12px; text-align:center; background:#E8F8F7;">
-        <strong>南投草屯光慧文教館（插畫示意）</strong>
-        <p class="hint-text">每組 2 題選擇題（各 5 天幣）與 1 題是非題（3 天幣，限答一次）。</p>
-      </div>
-      <div class="group-grid" id="s2-grid"></div>
-    </section>
+          <div class="card" style="padding:12px; text-align:center; background:#E8F8F7;">
+            <strong>南投草屯光慧文教館（插畫示意）</strong>
+            <p class="hint-text">每組 2 題選擇題（各 5 天幣）與 1 題是非題（3 天幣，限答一次）。</p>
+          </div>
+          <div class="group-grid" id="s2-grid"></div>
+        </section>
       </div>
       <div class="side-col" id="side-col">
-      <div class="task-dock" id="task-dock">
-        <div class="task-dock-head">
-          <span id="dock-title">環境觀察：入口</span>
-          <span id="dock-badge">等你出發</span>
+        <div class="task-dock" id="task-dock">
+          <div class="task-dock-head">
+            <span id="dock-title">環境觀察：入口</span>
+            <span id="dock-badge">等你出發</span>
+          </div>
+          <div class="task-dock-body" id="dock-desc">先看看空間配置，點選地圖上的物件（例如瓦斯爐、佛桌、毛筆）走過去，就能開啟任務面板與選擇題。</div>
+          <button type="button" class="btn btn-primary" id="dock-quiz-btn" disabled onclick="openActiveStationQuiz()">把小志工拖到物品旁接任務</button>
         </div>
-        <div class="task-dock-body" id="dock-desc">先看看空間配置，點選地圖上的物件（例如瓦斯爐、佛桌、毛筆）走過去，就能開啟任務面板與選擇題。</div>
-        <button type="button" class="btn btn-primary" id="dock-quiz-btn" disabled onclick="openActiveStationQuiz()">把小志工拖到物品旁接任務</button>
-      </div>
-      <div class="quiz-panel" id="quiz-panel" aria-live="polite">
-        <div class="modal-tag" id="m-tag"></div>
-        <div class="modal-q" id="m-q"></div>
-        <div class="opt-list" id="m-opts"></div>
-        <div class="feedback-box" id="m-fb"></div>
-        <button type="button" class="btn btn-primary" id="m-close" style="margin-top:12px; display:none;" onclick="closeModal()">完成，繼續探索</button>
-      </div>
+        <div class="quiz-panel" id="quiz-panel" aria-live="polite">
+          <div class="modal-tag" id="m-tag"></div>
+          <div class="modal-q" id="m-q"></div>
+          <div class="opt-list" id="m-opts"></div>
+          <div class="feedback-box" id="m-fb"></div>
+          <button type="button" class="btn btn-primary" id="m-close" style="margin-top:12px; display:none;" onclick="closeModal()">完成，繼續探索</button>
+        </div>
       </div>
     </div>
 
@@ -294,7 +250,6 @@
     </div>
   </main>
 
-  <!-- 結算與反思 -->
   <main class="screen" id="screen-result">
     <section class="passbook">
       <h2 style="text-align:center; color:#9C5700; margin-bottom:6px;">功德銀行帳本</h2>
@@ -333,13 +288,11 @@
     const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbze-XAE4YjP68W0anTfCZjWUcupJzi5XK7a2eu_ShpW22FI7VyjxchHoFtbjDDstFXv3g/exec";
     const STORAGE_KEY = "chongde_game_v3";
 
-    /* ===== 美術設定：想換成自己的圖片，只要填這裡（留空就用內建插畫） ===== */
     const IMAGES = {
-      rooms:  { "廚房": "", "佛堂": "", "文書室": "", "活動場地": "" },   // 例："images/kitchen.jpg"（比例 6:7）
+      rooms:  { "廚房": "", "佛堂": "", "文書室": "", "活動場地": "" },
       groups: { "道務組": "", "班務組": "", "文書組": "", "服務組": "", "總務組": "", "接待組": "", "炊事組": "", "社教組": "", "社服組": "", "大事紀組": "" }
     };
 
-    /* ===== Q 版人物產生器 ===== */
     function chibi(c) {
       const L = "#4A2F27", h = c.hair;
       const back = {
@@ -392,7 +345,6 @@
       return `<svg viewBox="-2 -6 104 140" role="img" aria-label="${name}">${chibi(c)}</svg>`;
     }
 
-    /* ===== 場景插畫：座標以各站點左上角為原點 ===== */
     const W = 'fill="#C8955F" stroke="#4A2F27" stroke-width="1.5"';
     const ART = {
       "s1_k1": `<g ${P}><path d="M14 4h92l8 22H6z" fill="#CFD8DC"/><rect x="4" y="66" width="112" height="44" ${W}/><rect x="0" y="58" width="120" height="10" rx="2" fill="#ECEFF1"/><rect x="16" y="52" width="40" height="7" fill="#37474F"/><rect x="66" y="52" width="40" height="7" fill="#37474F"/><path d="M20 34h32v14q0 5-5 5H25q-5 0-5-5z" fill="#EF5350"/><path d="M17 34h38" stroke-width="4"/><path d="M70 45h30l-4 8H74zM98 46l18-7" fill="#455A64"/></g><path d="M32 30q-6-7 0-13M43 30q-6-7 0-13" fill="none" stroke="#B0BEC5" stroke-width="3" stroke-linecap="round"/>`,
@@ -427,99 +379,80 @@
     }
 
     const ROOM_META = {
-      "廚房": {
-        intro: "歡迎來到香噴噴的廚房！爐子、烤箱、砧板、洗碗槽都在喊「幫幫我」。把小志工拖過去看看！"
-      },
-      "佛堂": {
-        intro: "進佛堂囉，腳步放輕、心放靜。找找看哪裡能幫忙；壇務與執禮要跟著前賢學喔。"
-      },
-      "文書室": {
-        intro: "文書室裡藏著筆墨、表單、福袋和電腦。細心高手，換你上場！"
-      },
-      "活動場地": {
-        intro: "活動開場啦！聊天、迎賓、帶團康，找到你的舞台。"
-      }
+      "廚房": { intro: "歡迎來到香噴噴的廚房！爐子、烤箱、砧板、洗碗槽都在喊「幫幫我」。把小志工拖過去看看！" },
+      "佛堂": { intro: "進佛堂囉，腳步放輕、心放靜。找找看哪裡能幫忙；壇務與執禮要跟著前賢學喔。" },
+      "文書室": { intro: "文書室裡藏著筆墨、表單、福袋和電腦。細心高手，換你上場！" },
+      "活動場地": { intro: "活動開場啦！聊天、迎賓、帶團康，找到你的舞台。" }
     };
 
     const QUESTIONS = {
       stage1: [
-        // 廚房
         { id: "s1_k1", room: "廚房", x: 36, y: 48, w: 120, h: 112, color: "#FFCCBC", key: "瓦斯爐", coins: 5, correct: "烹調美味的素食晚餐", wrong: ["書寫表文", "指揮交通"], note: "大廚上線！道場廚房走素食路線，香味一樣犯規。" },
         { id: "s1_k2", room: "廚房", x: 204, y: 48, w: 120, h: 112, color: "#FFE0B2", key: "烤箱", coins: 5, correct: "製作蛋糕、點心", wrong: ["協助獻供", "清洗碗盤"], note: "叮～幸福出爐！點心也要素食喔。" },
         { id: "s1_k3", room: "廚房", x: 36, y: 224, w: 120, h: 112, color: "#DCEDC8", key: "菜刀砧板", coins: 3, correct: "切菜、備菜", wrong: ["準備蘋果與五行珠手鍊", "門口微笑接引"], note: "刀工練起來！拿刀要專心，手指不是食材。" },
         { id: "s1_k4", room: "廚房", x: 204, y: 224, w: 120, h: 112, color: "#B3E5FC", key: "洗碗槽", coins: 3, correct: "清洗碗盤", wrong: ["帶領團康活動", "登錄雲端道務系統"], note: "泡泡大作戰！讓碗盤亮晶晶。" },
-        // 佛堂
         { id: "s1_t1", room: "佛堂", x: 100, y: 164, w: 160, h: 112, color: "#FFE082", key: "佛桌、拜墊", coins: 5, correct: "壇務：在前賢帶領下學習平爐、擦佛桌、整理拜墊", wrong: ["烹調美味的素食晚餐", "協助填寫掛號單"], note: "輕手輕腳、恭敬用心，跟著前賢一步步學。" },
         { id: "s1_t2", room: "佛堂", x: 4, y: 48, w: 120, h: 112, color: "#C8E6C9", key: "水果與供盤", coins: 3, correct: "洗果、整理供果", wrong: ["切菜、備菜", "製作蛋糕、點心"], note: "先洗手再碰水果，偷吃扣的可是形象分。" },
         { id: "s1_t3", room: "佛堂", x: 236, y: 48, w: 120, h: 112, color: "#D1C4E9", key: "禮袍", coins: 8, correct: "在前賢帶領下學習協助獻供", wrong: ["門口微笑接引、請來賓淨手", "清洗碗盤"], note: "穿上禮袍，氣質值瞬間上升！記得先跟前賢學習。" },
         { id: "s1_t4", room: "佛堂", x: 115, y: 282, w: 120, h: 112, color: "#B2DFDB", key: "佛桌兩側", coins: 10, correct: "在前賢帶領下學習擔任上下執禮", wrong: ["活動金頭腦：帶團康", "書寫表文"], note: "高階任務！執禮要有前賢帶領和練習。" },
-        // 文書室
         { id: "s1_o1", room: "文書室", x: 36, y: 70, w: 120, h: 112, color: "#D7CCC8", key: "毛筆", coins: 10, correct: "書寫表文", wrong: ["洗果、整理供果", "社交達人：熱絡陪伴求道人"], note: "靜下心，一筆一畫都是誠意。" },
         { id: "s1_o2", room: "文書室", x: 36, y: 244, w: 120, h: 112, color: "#FFF9C4", key: "掛號單", coins: 5, correct: "協助填寫掛號單", wrong: ["切菜、備菜", "壇務：平爐、擦佛桌"], note: "細心偵探出動：名字、資料核對清楚！" },
         { id: "s1_o3", room: "文書室", x: 204, y: 70, w: 120, h: 112, color: "#FFCDD2", key: "小福袋", coins: 3, correct: "準備蘋果與五行珠手鍊", wrong: ["協助獻供", "烹調美味的素食晚餐"], note: "蘋果加五行珠手鍊，祝福打包中～" },
         { id: "s1_o4", room: "文書室", x: 204, y: 244, w: 120, h: 112, color: "#BBDEFB", key: "電腦", coins: 8, correct: "將求道資料登錄雲端道務系統", wrong: ["帶領團康活動", "清洗碗盤"], note: "雲端建檔啟動！個資要守好。" },
-        // 活動場地
         { id: "s1_h1", room: "活動場地", x: 36, y: 70, w: 120, h: 112, color: "#E1BEE7", key: "聊天泡泡", coins: 5, correct: "社交達人：熱絡陪伴求道人", wrong: ["書寫表文", "洗果、整理供果"], note: "破冰高手！一句「你好」就能開啟話題。" },
         { id: "s1_h2", room: "活動場地", x: 36, y: 244, w: 120, h: 112, color: "#B2EBF2", key: "毛巾", coins: 3, correct: "門口微笑接引、請來賓淨手", wrong: ["登錄雲端道務系統", "切菜、備菜"], note: "微笑加毛巾，迎賓雙重暖擊！" },
         { id: "s1_h3", room: "活動場地", x: 204, y: 226, w: 120, h: 112, color: "#FFE0B2", key: "麥克風", coins: 8, correct: "活動金頭腦：帶團康", wrong: ["協助填寫掛號單", "在前賢帶領下學習平爐"], note: "全場嗨起來！氣氛要熱，安全要顧。" }
       ],
       stage2: [
-        {"group": "道務組", "sub": "辦道・機動・檔案・成全・培訓", "duty": "🧭 道場的導航員：排行事曆、顧壇務、陪道親成長", "mcq": {"id": "v3_g1_a", "q": "新的一年到了！誰要先把「全年度行事曆」生出來？", "coins": 5, "options": ["道務組", "炊事組：先看哪天吃湯圓", "大事紀組：先拍月曆封面"], "answer": "道務組", "note": "擬定全年度行事曆是道務組的工作綱要。"}, "mcq2": {"id": "v3_g1_b", "q": "法會獻供與壇務人員的培訓、排班，要找哪個組？", "coins": 5, "options": ["道務組", "總務組交通組", "社服組募款小隊"], "answer": "道務組", "note": "道務組負責法會工作排配，以及獻供、壇務人員培訓。"}, "tf": {"id": "v3_g1_t", "q": "道務組裡有「成全組」，關心與培訓成全人才。", "coins": 3, "answer": true, "note": "沒錯！道務組下有辦道、機動、檔案、成全、培訓五個小組。"}},
-        {"group": "班務組", "sub": "培訓・庶務・班務・課務", "duty": "📚 研究班的班導師：排課、開班、培訓講師", "mcq": {"id": "v3_g2_a", "q": "研究班要開課了，誰負責「設班與排課」？", "coins": 5, "options": ["班務組", "接待組：站在門口排就好", "炊事組：照菜單排"], "answer": "班務組", "note": "設班及排課事宜是班務組的工作。"}, "mcq2": {"id": "v3_g2_b", "q": "某班最近出席率下滑，班務組會怎麼做？", "coins": 5, "options": ["回報出席率、關心班員、督導班務", "假裝沒看到，反正椅子很乖", "把課表藏起來製造神秘感"], "answer": "回報出席率、關心班員、督導班務", "note": "回報各班出席率、督導班務運作，都是班務組的任務。"}, "tf": {"id": "v3_g2_t", "q": "五種班教材訂購、班務手冊製作，班務組也會處理。", "coins": 3, "answer": true, "note": "庶務工作超重要，教材沒到，上課只能看空氣。"}},
-        {"group": "文書組", "sub": "文書資料・表文建檔・電腦資訊・培訓", "duty": "✍️ 道場的記憶卡：表文、建檔、報表、線上報名", "mcq": {"id": "v3_g3_a", "q": "活動要開放「線上系統報名」，誰來設定最合適？", "coins": 5, "options": ["文書組", "總務組維護組：拿扳手設定", "社教組小朋友"], "answer": "文書組", "note": "電腦資訊工作包含線上報名系統與報名表格製作。"}, "mcq2": {"id": "v3_g3_b", "q": "法會當天，「報到簽到表」和表文書寫是誰的拿手好戲？", "coins": 5, "options": ["文書組", "交通組", "直播組"], "answer": "文書組", "note": "報到、表文與愿文書寫都是文書組的工作。"}, "tf": {"id": "v3_g3_t", "q": "求道人資料很有趣，可以截圖貼到限時動態。", "coins": 3, "answer": false, "note": "不行不行！個資要好好保護，限動請貼風景。"}},
-        {"group": "服務組", "sub": "活動・輔導・善歌", "duty": "🎤 法會氣氛製造機：帶活動、輔導班員、教善歌", "mcq": {"id": "v3_g4_a", "q": "【活動組】課間大家快睡著了，你的救援招式是？", "coins": 5, "options": ["帶一段活動或帶動唱", "跟著一起睡，感情更好", "突然大喊抽考"], "answer": "帶一段活動或帶動唱", "note": "活動組負責課間活動、相見歡、早操與帶動唱。"}, "mcq2": {"id": "v3_g4_b", "q": "【輔導組】有位新班員一臉「我是誰、我在哪」，你會？", "coins": 5, "options": ["主動陪伴、輕聲引導", "默默觀察到下課", "請他自己通靈"], "answer": "主動陪伴、輕聲引導", "note": "輔導組負責法會輔導員排配與班員狀況關心。"}, "tf": {"id": "v3_g4_t", "q": "【善歌組】安排善歌曲目與帶唱人員，屬於服務組。", "coins": 3, "answer": true, "note": "服務組三寶：活動組、輔導組、善歌組。"}},
-        {"group": "總務組", "sub": "環寢（含環保）・餐廳機動・維護・交通", "duty": "🛠️ 道場的萬能工具箱：寢室、餐廳、修繕、交通", "mcq": {"id": "v3_g5_a", "q": "牌樓外車子排成貪食蛇了！指揮交通是哪個組？", "coins": 5, "options": ["總務組交通組", "接待組：用微笑讓車停下", "大事紀組：先拍再說"], "answer": "總務組交通組", "note": "交通指揮與車輛調度屬總務組。上場要受過培訓喔！"}, "mcq2": {"id": "v3_g5_b", "q": "【環寢組】寢室大作戰，哪一項是你的任務？", "coins": 5, "options": ["準備寢具備品、垃圾分類回收", "半夜舉辦枕頭大賽", "把棉被藏起來尋寶"], "answer": "準備寢具備品、垃圾分類回收", "note": "環寢組管寢位、寢具、備品、浴廁整潔與垃圾分類。"}, "tf": {"id": "v3_g5_t", "q": "打飯打菜、收碗洗碗，是總務組「餐廳機動組」的任務。", "coins": 3, "answer": true, "note": "很多人以為是炊事組，恭喜你沒上當（或學到了）！"}},
-        {"group": "接待組", "sub": "培訓・招待・保管", "duty": "😊 道場的第一印象：迎賓、禮儀、接待用品", "mcq": {"id": "v3_g6_a", "q": "道親走到門口，你的「開場技能」是？", "coins": 5, "options": ["微笑問好、親切引導", "低頭滑手機裝忙", "躲到盆栽後面觀察"], "answer": "微笑問好、親切引導", "note": "迎來送往是招待組的重要任務。"}, "mcq2": {"id": "v3_g6_b", "q": "接待用的領巾和服裝配備，由誰保管維護？", "coins": 5, "options": ["接待組的保管組", "誰撿到就誰的", "炊事組放冰箱保鮮"], "answer": "接待組的保管組", "note": "保管組負責接待用品與服裝、領巾配備。"}, "tf": {"id": "v3_g6_t", "q": "接待只要笑得夠大聲就好，不必學接待禮儀。", "coins": 3, "answer": false, "note": "接待禮節要培訓的！美姿美儀也在課表上。"}},
-        {"group": "炊事組", "sub": "培訓・炊具・採買・烘焙", "duty": "🍲 道場的元氣補給站：素食料理、採買、烘焙", "mcq": {"id": "v3_g7_a", "q": "【烘焙組】中秋節快到了，炊事組可能端出什麼？", "coins": 5, "options": ["素月餅", "葷食烤肉串", "空盤子，重在意境"], "answer": "素月餅", "note": "端午素粽、中秋月餅、過年素料，都是應景好味道。"}, "mcq2": {"id": "v3_g7_b", "q": "【炊具組】發現鍋子破損了，正確做法是？", "coins": 5, "options": ["分成可修、不可修，需要時再添購", "塞到櫃子最深處當沒看到", "拿來當安全帽"], "answer": "分成可修、不可修，需要時再添購", "note": "炊具要分類、清點，拍照建檔才好管理。"}, "tf": {"id": "v3_g7_t", "q": "採買組要找貨好、價實的廠商，不是看到貴的就買。", "coins": 3, "answer": true, "note": "精打細算也是一種修行。"}},
-        {"group": "社教組", "sub": "幼教・讀經推廣・獎助學金", "duty": "🧒 小小道親的孩子王：讀經、幼教、獎學金", "mcq": {"id": "v3_g8_a", "q": "大活動時小朋友滿場跑，社教組會怎麼做？", "coins": 5, "options": ["安排人員帶動小朋友", "發給每人一支麥克風", "跟他們比賽誰跑得快"], "answer": "安排人員帶動小朋友", "note": "幼教組負責大場合的兒童帶動。"}, "mcq2": {"id": "v3_g8_b", "q": "立德班「節孝獎學金」的事宜，是誰在統籌？", "coins": 5, "options": ["社教組", "總務組維護組", "班務組課務小隊"], "answer": "社教組", "note": "獎助學金組統籌節孝獎學金。"}, "tf": {"id": "v3_g8_t", "q": "讀經帶讀師資，不需要培訓，聲音大就能上場。", "coins": 3, "answer": false, "note": "讀經推廣組要培訓帶讀師資，聲音大只是加分題。"}},
-        {"group": "社服組", "sub": "崇禮尚義・義診・募款・年節（含保健）", "duty": "💗 道場的暖暖包：關懷慰問、義診、急難救助", "mcq": {"id": "v3_g9_a", "q": "遠方發生急難需要幫忙，哪個組會發起募款？", "coins": 5, "options": ["社服組", "音控小隊", "炊事組炊具組"], "answer": "社服組", "note": "國內外急難救助募款是社服組的工作。"}, "mcq2": {"id": "v3_g9_b", "q": "【保健】同學說頭暈想吐，你的正確反應是？", "coins": 5, "options": ["扶他坐下，通知負責人", "把自己的藥分他吃", "叫他撐住，快下課了"], "answer": "扶他坐下，通知負責人", "note": "不自行給藥；狀況緊急就撥 119。"}, "tf": {"id": "v3_g9_t", "q": "年節時致贈點傳師禮品與卡片，社服組也會張羅。", "coins": 3, "answer": true, "note": "關懷不只在急難時，年節問候也很暖。"}},
-        {"group": "大事紀組", "sub": "攝錄影・剪輯・器材資料・直播（含音控）", "duty": "🎬 道場的時光攝影師：拍攝、剪片、音控、直播", "mcq": {"id": "v3_g10_a", "q": "【剪輯組】活動結束，大家想重溫感動時刻，誰出動？", "coins": 5, "options": ["大事紀組剪回顧影片", "交通組倒車重播", "大家閉眼回想就好"], "answer": "大事紀組剪回顧影片", "note": "回顧影片製作與上傳建檔，是剪輯組的任務。"}, "mcq2": {"id": "v3_g10_b", "q": "【直播組】遠方道親想線上參加，可能會用到什麼？", "coins": 5, "options": ["ZOOM、Meet、OBS", "電鍋、蒸籠", "掃把、畚箕"], "answer": "ZOOM、Meet、OBS", "note": "直播組負責直播事務與軟體設定。"}, "tf": {"id": "v3_g10_t", "q": "多媒體放映、音控協助，是大事紀組的工作。", "coins": 3, "answer": true, "note": "麥克風一響，功臣就在角落。"}}
+        { group: "道務組", sub: "辦道・機動・檔案・成全・培訓", duty: "🧭 道場的導航員：排行事曆、顧壇務、陪道親成長", mcq: { id: "v3_g1_a", q: "新的一年到了！誰要先把「全年度行事曆」生出來？", coins: 5, options: ["道務組", "炊事組：先看哪天吃湯圓", "大事紀組：先拍月曆封面"], answer: "道務組", note: "擬定全年度行事曆是道務組的工作綱要。" }, mcq2: { id: "v3_g1_b", q: "法會獻供與壇務人員的培訓、排班，要找哪個組？", coins: 5, options: ["道務組", "總務組交通組", "社服組募款小隊"], answer: "道務組", note: "道務組負責法會工作排配，以及獻供、壇務人員培訓。" }, tf: { id: "v3_g1_t", q: "道務組裡有「成全組」，關心與培訓成全人才。", coins: 3, answer: true, note: "沒錯！道務組下有辦道、機動、檔案、成全、培訓五個小組。" } },
+        { group: "班務組", sub: "培訓・庶務・班務・課務", duty: "📚 研究班的班導師：排課、開班、培訓講師", mcq: { id: "v3_g2_a", q: "研究班要開課了，誰負責「設班與排課」？", coins: 5, options: ["班務組", "接待組：站在門口排就好", "炊事組：照菜單排"], answer: "班務組", note: "設班及排課事宜是班務組的工作。" }, mcq2: { id: "v3_g2_b", q: "某班最近出席率下滑，班務組會怎麼做？", coins: 5, options: ["回報出席率、關心班員、督導班務", "假裝沒看到，反正椅子很乖", "把課表藏起來製造神秘感"], answer: "回報出席率、關心班員、督導班務", note: "回報各班出席率、督導班務運作，都是班務組的任務。" }, tf: { id: "v3_g2_t", q: "五種班教材訂購、班務手冊製作，班務組也會處理。", coins: 3, answer: true, note: "庶務工作超重要，教材沒到，上課只能看空氣。" } },
+        { group: "文書組", sub: "文書資料・表文建檔・電腦資訊・培訓", duty: "✍️ 道場的記憶卡：表文、建檔、報表、線上報名", mcq: { id: "v3_g3_a", q: "活動要開放「線上系統報名」，誰來設定最合適？", coins: 5, options: ["文書組", "總務組維護組：拿扳手設定", "社教組小朋友"], answer: "文書組", note: "電腦資訊工作包含線上報名系統與報名表格製作。" }, mcq2: { id: "v3_g3_b", q: "法會當天，「報到簽到表」和表文書寫是誰的拿手好戲？", coins: 5, options: ["文書組", "交通組", "直播組"], answer: "文書組", note: "報到、表文與愿文書寫都是文書組的工作。" }, tf: { id: "v3_g3_t", q: "求道人資料很有趣，可以截圖貼到限時動態。", coins: 3, answer: false, note: "不行不行！個資要好好保護，限動請貼風景。" } },
+        { group: "服務組", sub: "活動・輔導・善歌", duty: "🎤 法會氣氛製造機：帶活動、輔導班員、教善歌", mcq: { id: "v3_g4_a", q: "【活動組】課間大家快睡著了，你的救援招式是？", coins: 5, options: ["帶一段活動或帶動唱", "跟著一起睡，感情更好", "突然大喊抽考"], answer: "帶一段活動或帶動唱", note: "活動組負責課間活動、相見歡、早操與帶動唱。" }, mcq2: { id: "v3_g4_b", q: "【輔導組】有位新班員一臉「我是誰、我在哪」，你會？", coins: 5, options: ["主動陪伴、輕聲引導", "默默觀察到下課", "請他自己通靈"], answer: "主動陪伴、輕聲引導", note: "輔導組負責法會輔導員排配與班員狀況關心。" }, tf: { id: "v3_g4_t", q: "【善歌組】安排善歌曲目與帶唱人員，屬於服務組。", coins: 3, answer: true, note: "服務組三寶：活動組、輔導組、善歌組。" } },
+        { group: "總務組", sub: "環寢（含環保）・餐廳機動・維護・交通", duty: "🛠️ 道場的萬能工具箱：寢室、餐廳、修繕、交通", mcq: { id: "v3_g5_a", q: "牌樓外車子排成貪食蛇了！指揮交通是哪個組？", coins: 5, options: ["總務組交通組", "接待組：用微笑讓車停下", "大事紀組：先拍再說"], answer: "總務組交通組", note: "交通指揮與車輛調度屬總務組。上場要受過培訓喔！" }, mcq2: { id: "v3_g5_b", q: "【環寢組】寢室大作戰，哪一項是你的任務？", coins: 5, options: ["準備寢具備品、垃圾分類回收", "半夜舉辦枕頭大賽", "把棉被藏起來尋寶"], answer: "準備寢具備品、垃圾分類回收", note: "環寢組管寢位、寢具、備品、浴廁整潔與垃圾分類。" }, tf: { id: "v3_g5_t", q: "打飯打菜、收碗洗碗，是總務組「餐廳機動組」的任務。", coins: 3, answer: true, note: "很多人以為是炊事組，恭喜你沒上當（或學到了）！" } },
+        { group: "接待組", sub: "培訓・招待・保管", duty: "😊 道場的第一印象：迎賓、禮儀、接待用品", mcq: { id: "v3_g6_a", q: "道親走到門口，你的「開場技能」是？", coins: 5, options: ["微笑問好、親切引導", "低頭滑手機裝忙", "躲到盆栽後面觀察"], answer: "微笑問好、親切引導", note: "迎來送往是招待組的重要任務。" }, mcq2: { id: "v3_g6_b", q: "接待用的領巾和服裝配備，由誰保管維護？", coins: 5, options: ["接待組的保管組", "誰撿到就誰的", "炊事組放冰箱保鮮"], answer: "接待組的保管組", note: "保管組負責接待用品與服裝、領巾配備。" }, tf: { id: "v3_g6_t", q: "接待只要笑得夠大聲就好，不必學接待禮儀。", coins: 3, answer: false, note: "接待禮節要培訓的！美姿美儀也在課表上。" } },
+        { group: "炊事組", sub: "培訓・炊具・採買・烘焙", duty: "🍲 道場的元氣補給站：素食料理、採買、烘焙", mcq: { id: "v3_g7_a", q: "【烘焙組】中秋節快到了，炊事組可能端出什麼？", coins: 5, options: ["素月餅", "葷食烤肉串", "空盤子，重在意境"], answer: "素月餅", note: "端午素粽、中秋月餅、過年素料，都是應景好味道。" }, mcq2: { id: "v3_g7_b", q: "【炊具組】發現鍋子破損了，正確做法是？", coins: 5, options: ["分成可修、不可修，需要時再添購", "塞到櫃子最深處當沒看到", "拿來當安全帽"], answer: "分成可修、不可修，需要時再添購", note: "炊具要分類、清點，拍照建檔才好管理。" }, tf: { id: "v3_g7_t", q: "採買組要找貨好、價實的廠商，不是看到貴的就買。", coins: 3, answer: true, note: "精打細算也是一種修行。" } },
+        { group: "社教組", sub: "幼教・讀經推廣・獎助學金", duty: "🧒 小小道親的孩子王：讀經、幼教、獎學金", mcq: { id: "v3_g8_a", q: "大活動時小朋友滿場跑，社教組會怎麼做？", coins: 5, options: ["安排人員帶動小朋友", "發給每人一支麥克風", "跟他們比賽誰跑得快"], answer: "安排人員帶動小朋友", note: "幼教組負責大場合的兒童帶動。" }, mcq2: { id: "v3_g8_b", q: "立德班「節孝獎學金」的事宜，是誰在統籌？", coins: 5, options: ["社教組", "總務組維護組", "班務組課務小隊"], answer: "社教組", note: "獎助學金組統籌節孝獎學金。" }, tf: { id: "v3_g8_t", q: "讀經帶讀師資，不需要培訓，聲音大就能上場。", coins: 3, answer: false, note: "讀經推廣組要培訓帶讀師資，聲音大只是加分題。" } },
+        { group: "社服組", sub: "崇禮尚義・義診・募款・年節（含保健）", duty: "💗 道場的暖暖包：關懷慰問、義診、急難救助", mcq: { id: "v3_g9_a", q: "遠方發生急難需要幫忙，哪個組會發起募款？", coins: 5, options: ["社服組", "音控小隊", "炊事組炊具組"], answer: "社服組", note: "國內外急難救助募款是社服組的工作。" }, mcq2: { id: "v3_g9_b", q: "【保健】同學說頭暈想吐，你的正確反應是？", coins: 5, options: ["扶他坐下，通知負責人", "把自己的藥分他吃", "叫他撐住，快下課了"], answer: "扶他坐下，通知負責人", note: "不自行給藥；狀況緊急就撥 119。" }, tf: { id: "v3_g9_t", q: "年節時致贈點傳師禮品與卡片，社服組也會張羅。", coins: 3, answer: true, note: "關懷不只在急難時，年節問候也很暖。" } },
+        { group: "大事紀組", sub: "攝錄影・剪輯・器材資料・直播（含音控）", duty: "🎬 道場的時光攝影師：拍攝、剪片、音控、直播", mcq: { id: "v3_g10_a", q: "【剪輯組】活動結束，大家想重溫感動時刻，誰出動？", coins: 5, options: ["大事紀組剪回顧影片", "交通組倒車重播", "大家閉眼回想就好"], answer: "大事紀組剪回顧影片", note: "回顧影片製作與上傳建檔，是剪輯組的任務。" }, mcq2: { id: "v3_g10_b", q: "【直播組】遠方道親想線上參加，可能會用到什麼？", coins: 5, options: ["ZOOM、Meet、OBS", "電鍋、蒸籠", "掃把、畚箕"], answer: "ZOOM、Meet、OBS", note: "直播組負責直播事務與軟體設定。" }, tf: { id: "v3_g10_t", q: "多媒體放映、音控協助，是大事紀組的工作。", coins: 3, answer: true, note: "麥克風一響，功臣就在角落。" } }
       ]
     };
 
-    const WISH_LIST = ["道務組（辦道・機動・檔案・成全・培訓）", "班務組（培訓・庶務・班務・課務）", "文書組（文書資料・表文建檔・電腦資訊・培訓）", "服務組（活動・輔導・善歌）", "總務組（環寢）", "接待組（培訓・招待・保管）", "炊事組（培訓・炊具・採買・烘焙）", "社教組（幼教・讀經推廣・獎助學金）", "社服組（崇禮尚義・義診・募款・年節）", "大事紀組（攝錄影・剪輯・器材資料・直播）"];
+    const WISH_LIST = [
+      "道務組（辦道・機動・檔案・成全・培訓）", "班務組（培訓・庶務・班務・課務）", "文書組（文書資料・表文建檔・電腦資訊・培訓）",
+      "服務組（活動・輔導・善歌）", "總務組（環寢）", "接待組（培訓・招待・保管）",
+      "炊事組（培訓・炊具・採買・烘焙）", "社教組（幼教・讀經推廣・獎助學金）", "社服組（崇禮尚義・義診・募款・年節）",
+      "大事紀組（攝錄影・剪輯・器材資料・直播）"
+    ];
 
-    let state = {
-      recordId: "", name: "", classCode: "", before: 0, after: 0, wish: "",
-      startTime: 0, seconds: 0, results: {}
-    };
-    let currentStage = 1;
-    let currentRoom = "廚房";
-    let playerPos = { x: 320, y: 392 };
-    let activeStation = null;
-    let activeQuiz = null;
+    let state = { recordId: "", name: "", classCode: "", before: 0, after: 0, wish: "", startTime: 0, seconds: 0, results: {}, tried: {} };
+    let currentStage = 1, currentRoom = "廚房", playerPos = { x: 320, y: 392 }, activeStation = null, activeQuiz = null;
 
     function loadState() {
       try {
         const raw = localStorage.getItem(STORAGE_KEY);
         if (raw) {
           const parsed = JSON.parse(raw);
-          if (parsed && parsed.recordId) state = parsed;
+          if (parsed && parsed.recordId) state = Object.assign(state, parsed);
         }
       } catch (e) {}
     }
-    function saveState() {
-      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
-    }
+    function saveState() { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {} }
     function showToast(msg) {
       const el = document.getElementById("toast");
-      el.textContent = msg;
-      el.classList.add("show");
+      el.textContent = msg; el.classList.add("show");
       setTimeout(() => el.classList.remove("show"), 1400);
     }
     function calcTotals() {
       let s1 = 0, s2 = 0, firstTry = 0, s1Done = 0, s2Done = 0;
-      QUESTIONS.stage1.forEach(q => {
-        const r = state.results[q.id];
-        if (r && r.done) { s1Done++; s1 += r.coins; if (r.firstTry) firstTry++; }
-      });
-      QUESTIONS.stage2.forEach(g => {
-        [g.mcq, g.mcq2, g.tf].forEach(q => {
-          const r = state.results[q.id];
-          if (r && r.done) { s2Done++; s2 += r.coins; if (r.firstTry) firstTry++; }
-        });
-      });
+      QUESTIONS.stage1.forEach(q => { const r = state.results[q.id]; if (r && r.done) { s1Done++; s1 += r.coins; if (r.firstTry) firstTry++; } });
+      QUESTIONS.stage2.forEach(g => { [g.mcq, g.mcq2, g.tf].forEach(q => { const r = state.results[q.id]; if (r && r.done) { s2Done++; s2 += r.coins; if (r.firstTry) firstTry++; } }); });
       return { s1, s2, total: s1 + s2, firstTry, s1Done, s2Done };
+    }
+    function getTitle(total) {
+      if (total >= 180) return "👑 全能崇德志工王";
+      if (total >= 130) return "🔥 熱血服務達人";
+      if (total >= 75) return "✨ 潛力股志工";
+      return "🌱 萌新小天使";
     }
     function updateTopBar() {
       const t = calcTotals();
@@ -528,13 +461,10 @@
       document.getElementById("s2-prog").textContent = String(t.s2Done);
     }
     function renderRatings(containerId, field) {
-      const box = document.getElementById(containerId);
-      box.innerHTML = "";
+      const box = document.getElementById(containerId); box.innerHTML = "";
       for (let i = 1; i <= 5; i++) {
-        const b = document.createElement("button");
-        b.type = "button";
-        b.className = "rate-btn" + (state[field] === i ? " active" : "");
-        b.textContent = String(i);
+        const b = document.createElement("button"); b.type = "button";
+        b.className = "rate-btn" + (state[field] === i ? " active" : ""); b.textContent = String(i);
         b.onclick = () => { state[field] = i; saveState(); renderRatings(containerId, field); };
         box.appendChild(b);
       }
@@ -544,26 +474,19 @@
       document.getElementById(id).classList.add("active");
       window.scrollTo(0, 0);
     }
-    /* 場次代碼＝當天日期，學生不用填；不同天的排行榜自動分開 */
     function todayCode() {
       const d = new Date();
       return "D" + d.getFullYear() + String(d.getMonth() + 1).padStart(2, "0") + String(d.getDate()).padStart(2, "0");
     }
     function startGame() {
       const name = document.getElementById("input-name").value.trim();
-      const classCode = todayCode();
       if (!name) { alert("請填寫「暱稱」喔！"); return; }
       if (!state.recordId) {
         state.recordId = "CD_" + Date.now() + "_" + Math.floor(Math.random() * 10000);
         state.startTime = Date.now();
       }
-      state.name = name;
-      state.classCode = classCode;
-      saveState();
-      showScreen("screen-game");
-      resetToEntrance();
-      renderStage2();
-      updateTopBar();
+      state.name = name; state.classCode = todayCode();
+      saveState(); showScreen("screen-game"); resetToEntrance(); renderStage2(); updateTopBar();
     }
     function switchStage(n) {
       if (busy()) return;
@@ -578,32 +501,21 @@
     }
     function switchRoom(room, el) {
       if (busy()) return;
-      resetView();
-      currentRoom = room;
+      resetView(); currentRoom = room;
       document.querySelectorAll(".room-tab").forEach(b => b.classList.remove("active"));
-      el.classList.add("active");
-      resetToEntrance();
+      el.classList.add("active"); resetToEntrance();
     }
     function resetToEntrance() {
-      playerPos = { x: 320, y: 392 };
-      activeStation = null;
-      updatePlayerTransform();
-      renderFloorplan();
-      const meta = ROOM_META[currentRoom];
+      playerPos = { x: 320, y: 392 }; activeStation = null; updatePlayerTransform(); renderFloorplan();
       document.getElementById("hud-status").textContent = `位置：${currentRoom}入口（觀察中）`;
       document.getElementById("dock-title").textContent = `環境觀察：${currentRoom}入口`;
       document.getElementById("dock-badge").textContent = "探索中";
-      document.getElementById("dock-desc").textContent = meta.intro;
+      document.getElementById("dock-desc").textContent = ROOM_META[currentRoom].intro;
       const btn = document.getElementById("dock-quiz-btn");
-      btn.disabled = true;
-      btn.textContent = "把小志工拖到物品旁接任務";
+      btn.disabled = true; btn.textContent = "把小志工拖到物品旁接任務";
     }
-    function updatePlayerTransform() {
-      document.getElementById("player-marker").setAttribute("transform", `translate(${playerPos.x}, ${playerPos.y})`);
-    }
-    function getStationCenter(s) {
-      return { x: s.x + s.w / 2, y: s.y + s.h / 2 };
-    }
+    function updatePlayerTransform() { document.getElementById("player-marker").setAttribute("transform", `translate(${playerPos.x}, ${playerPos.y})`); }
+    function getStationCenter(s) { return { x: s.x + s.w / 2, y: s.y + s.h / 2 }; }
     function renderFloorplan() {
       const stationsEl = document.getElementById("map-stations");
       document.getElementById("map-decor").innerHTML = roomBackdrop(currentRoom);
@@ -615,8 +527,7 @@
         const label = `${q.key} ${done ? "✓" : "+" + q.coins}`;
         const lw = Math.min(q.w, label.length * 13 + 14);
         const g = document.createElementNS("http://www.w3.org/2000/svg", "g");
-        g.setAttribute("class", "station-node");
-        g.dataset.id = q.id;
+        g.setAttribute("class", "station-node"); g.dataset.id = q.id;
         g.setAttribute("transform", `translate(${q.x}, ${q.y})`);
         g.innerHTML = `<rect width="${q.w}" height="${q.h + 20}" rx="14" fill="${on ? "#FFF176" : "#fff"}" opacity="${on ? 0.5 : 0}" />
           ${photo ? `<circle cx="${q.w / 2}" cy="${q.h - 24}" r="14" fill="#FFD54F" stroke="#fff" stroke-width="3" />` : `<ellipse cx="${q.w / 2}" cy="${q.h - 2}" rx="${q.w / 2 - 6}" ry="7" fill="#000" opacity=".14" />${ART[q.id]}`}
@@ -628,89 +539,46 @@
     }
     function walkToStation(s) {
       if (busy()) return;
-      const c = getStationCenter(s);
-      closeModal();
+      const c = getStationCenter(s); closeModal();
       playerPos = { x: Math.min(336, c.x + 56), y: Math.min(396, s.y + s.h - 30) };
-      updatePlayerTransform();
-      arriveStation(s);
-      openStage1Quiz(s);
-    }
-    function nudgePlayer(dx, dy) {
-      if (busy()) return;
-      playerPos.x = Math.max(24, Math.min(336, playerPos.x + dx));
-      playerPos.y = Math.max(54, Math.min(396, playerPos.y + dy));
-      updatePlayerTransform();
-      const near = QUESTIONS.stage1.filter(q => q.room === currentRoom).find(s => {
-        const c = getStationCenter(s);
-        return Math.hypot(c.x - playerPos.x, c.y - playerPos.y) < 75;
-      });
-      if (near) {
-        arriveStation(near);
-      } else {
-        activeStation = null;
-        renderFloorplan();
-        document.getElementById("hud-status").textContent = `位置：(${Math.round(playerPos.x)}, ${Math.round(playerPos.y)})`;
-        document.getElementById("dock-quiz-btn").disabled = true;
-        document.getElementById("dock-quiz-btn").textContent = "把小志工拖到物品旁接任務";
-      }
+      updatePlayerTransform(); arriveStation(s); openStage1Quiz(s);
     }
     function arriveStation(s) {
-      activeStation = s;
-      renderFloorplan();
+      activeStation = s; renderFloorplan();
       const r = state.results[s.id];
       document.getElementById("hud-status").textContent = `已抵達：${s.key}旁`;
       document.getElementById("dock-title").textContent = `任務面板：${s.key}`;
       document.getElementById("dock-badge").textContent = r && r.done ? `已計分 +${r.coins}` : `最高 +${s.coins} 天幣`;
       document.getElementById("dock-desc").textContent = s.note;
       const btn = document.getElementById("dock-quiz-btn");
-      if (r && r.done) {
-        btn.disabled = true;
-        btn.textContent = "此站點已完成計分";
-      } else {
-        btn.disabled = false;
-        btn.textContent = `開始「${s.key}」選擇題`;
-      }
+      btn.disabled = !!(r && r.done);
+      btn.textContent = r && r.done ? "此站點已完成計分" : `開始「${s.key}」選擇題`;
     }
-    /* 作答中不能跳題，避免重開題目拿滿分 */
     function busy() {
       const open = activeQuiz && !(state.results[activeQuiz.id] && state.results[activeQuiz.id].done);
       if (open) showToast("先完成這一題喔！");
       return !!open;
     }
-    function refreshViews() {
-      if (currentStage === 1 && activeStation) arriveStation(activeStation);
-      renderStage2();
-    }
+    function refreshViews() { if (currentStage === 1 && activeStation) arriveStation(activeStation); renderStage2(); }
 
-    /* 地圖縮放、拖曳、左右互換 */
-    let view = { x: 0, y: 0, w: 360, h: 420 };
-    let drag = null, dragged = false;
+    let view = { x: 0, y: 0, w: 360, h: 420 }, drag = null, dragged = false;
     function applyView() {
       document.getElementById("floorplan-svg").classList.toggle("zoomed", view.w < 360);
       view.x = Math.max(0, Math.min(360 - view.w, view.x));
       view.y = Math.max(0, Math.min(420 - view.h, view.y));
       document.getElementById("floorplan-svg").setAttribute("viewBox", `${view.x} ${view.y} ${view.w} ${view.h}`);
     }
-    function zoomMap(f) {
-      const w = Math.max(160, Math.min(360, view.w * f)), h = w * 420 / 360;
-      view = { x: view.x + (view.w - w) / 2, y: view.y + (view.h - h) / 2, w, h };
-      applyView();
-    }
+    function zoomMap(f) { const w = Math.max(160, Math.min(360, view.w * f)), h = w * 420 / 360; view = { x: view.x + (view.w - w) / 2, y: view.y + (view.h - h) / 2, w, h }; applyView(); }
     function resetView() { view = { x: 0, y: 0, w: 360, h: 420 }; applyView(); }
     function swapSides() { document.getElementById("play-area").classList.toggle("swapped"); }
+
     (function enablePlayerDrag() {
-      const svg = document.getElementById("floorplan-svg");
-      const me = document.getElementById("player-marker");
+      const svg = document.getElementById("floorplan-svg"), me = document.getElementById("player-marker");
       let holding = false;
       const toMap = e => new DOMPoint(e.clientX, e.clientY).matrixTransform(svg.getScreenCTM().inverse());
-      const stationAt = pt => QUESTIONS.stage1.find(q => q.room === currentRoom &&
-        pt.x >= q.x - 12 && pt.x <= q.x + q.w + 12 && pt.y >= q.y - 12 && pt.y <= q.y + q.h + 32);
+      const stationAt = pt => QUESTIONS.stage1.find(q => q.room === currentRoom && pt.x >= q.x - 12 && pt.x <= q.x + q.w + 12 && pt.y >= q.y - 12 && pt.y <= q.y + q.h + 32);
       me.addEventListener("touchstart", e => e.preventDefault(), { passive: false });
-      me.addEventListener("pointerdown", e => {
-        if (busy()) return;
-        e.preventDefault(); e.stopPropagation();
-        holding = true; me.classList.add("holding");
-      });
+      me.addEventListener("pointerdown", e => { if (busy()) return; e.preventDefault(); e.stopPropagation(); holding = true; me.classList.add("holding"); });
       window.addEventListener("pointermove", e => {
         if (!holding) return;
         const pt = toMap(e);
@@ -720,8 +588,7 @@
         document.querySelectorAll("#map-stations .station-node").forEach(g => g.classList.toggle("target", !!hit && g.dataset.id === hit.id));
       });
       const drop = e => {
-        if (!holding) return;
-        holding = false; me.classList.remove("holding");
+        if (!holding) return; holding = false; me.classList.remove("holding");
         const hit = e.type === "pointerup" && stationAt(toMap(e));
         document.querySelectorAll(".station-node.target").forEach(g => g.classList.remove("target"));
         if (!hit) return;
@@ -729,8 +596,7 @@
         walkToStation(hit);
         if (done) showToast("這裡解完囉，換一個！");
       };
-      window.addEventListener("pointerup", drop);
-      window.addEventListener("pointercancel", drop);
+      window.addEventListener("pointerup", drop); window.addEventListener("pointercancel", drop);
     })();
 
     (function enableDrag() {
@@ -738,204 +604,135 @@
       svg.addEventListener("pointerdown", e => { drag = { x: e.clientX, y: e.clientY }; dragged = false; });
       window.addEventListener("pointermove", e => {
         if (!drag || view.w >= 360) return;
-        const k = 1 / svg.getScreenCTM().a;
-        const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+        const k = 1 / svg.getScreenCTM().a, dx = e.clientX - drag.x, dy = e.clientY - drag.y;
         if (!dragged && Math.hypot(dx, dy) < 6) return;
-        dragged = true;
-        view.x -= dx * k; view.y -= dy * k;
-        drag = { x: e.clientX, y: e.clientY };
-        applyView();
+        dragged = true; view.x -= dx * k; view.y -= dy * k; drag = { x: e.clientX, y: e.clientY }; applyView();
       });
       ["pointerup", "pointercancel"].forEach(n => window.addEventListener(n, () => drag = null));
       svg.addEventListener("click", e => { if (dragged) { e.stopPropagation(); dragged = false; } }, true);
     })();
 
-    function openActiveStationQuiz() {
-      if (!activeStation) return;
-      openStage1Quiz(activeStation);
-    }
-
+    function openActiveStationQuiz() { if (activeStation) openStage1Quiz(activeStation); }
     function renderStage2() {
-      const grid = document.getElementById("s2-grid");
-      grid.innerHTML = "";
+      const grid = document.getElementById("s2-grid"); grid.innerHTML = "";
       QUESTIONS.stage2.forEach(g => {
-        const card = document.createElement("div");
-        card.className = "group-card";
-        card.innerHTML = `<div class="group-avatar" style="background:${CHIBI[g.group].bg}">${avatarHTML(g.group)}</div>
-          <div style="font-weight:900;font-size:0.94rem;">${g.group}</div>
-          <div class="sub-tag">${g.sub}</div>
-          <div class="duty">${g.duty}</div>`;
-        const btns = document.createElement("div");
-        btns.className = "group-btns";
+        const card = document.createElement("div"); card.className = "group-card";
+        card.innerHTML = `<div class="group-avatar" style="background:${CHIBI[g.group].bg}">${avatarHTML(g.group)}</div><div style="font-weight:900;font-size:0.94rem;">${g.group}</div><div class="sub-tag">${g.sub}</div><div class="duty">${g.duty}</div>`;
+        const btns = document.createElement("div"); btns.className = "group-btns";
         [["mcq", "選擇一", 5], ["mcq2", "選擇二", 5], ["tf", "是非", 3]].forEach(([key, label, n]) => {
-          const r = state.results[g[key].id];
-          const b = document.createElement("button");
-          b.type = "button";
+          const r = state.results[g[key].id]; const b = document.createElement("button"); b.type = "button";
           b.className = "mini-btn" + (r && r.done ? (r.coins > 0 ? " done" : " missed") : "");
           b.textContent = r && r.done ? `${label} +${r.coins}` : `${label} (${n})`;
-          b.onclick = () => openStage2Quiz(g.group, key === "tf" ? "tf" : "mcq", g[key]);
-          btns.appendChild(b);
+          b.onclick = () => openStage2Quiz(g.group, key === "tf" ? "tf" : "mcq", g[key]); btns.appendChild(b);
         });
-        card.appendChild(btns);
-        grid.appendChild(card);
+        card.appendChild(btns); grid.appendChild(card);
       });
     }
-
-    function shuffle(arr) {
-      const a = [...arr];
-      for (let i = a.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1));
-        [a[i], a[j]] = [a[j], a[i]];
-      }
-      return a;
-    }
+    function shuffle(arr) { const a = [...arr]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
     function openStage1Quiz(q) {
-      if (busy()) return;
-      if (state.results[q.id] && state.results[q.id].done) return;
-      const opts = shuffle([q.correct, ...q.wrong]);
+      if (busy() || (state.results[q.id] && state.results[q.id].done)) return;
       activeQuiz = { id: q.id, type: "mcq", maxAttempts: 2, attempts: 0, coins: q.coins, answer: q.correct, note: q.note, title: `${q.room}・${q.key}` };
-      showModal(`${q.room}・${q.key}（最高 +${q.coins}）`, `叮！你發現了【${q.key}】！在這裡可以解鎖哪項服務？`, opts);
+      showModal(`${q.room}・${q.key}（最高 +${q.coins}）`, `叮！你發現了【${q.key}】！在這裡可以解鎖哪項服務？`, shuffle([q.correct, ...q.wrong]));
     }
     function openStage2Quiz(group, type, q) {
-      if (busy()) return;
-      if (state.results[q.id] && state.results[q.id].done) return;
+      if (busy() || (state.results[q.id] && state.results[q.id].done)) return;
       const isTF = type === "tf";
-      const opts = isTF ? ["○ 正確", "× 不正確"] : shuffle(q.options);
-      const ans = isTF ? (q.answer ? "○ 正確" : "× 不正確") : q.answer;
-      activeQuiz = { id: q.id, type, maxAttempts: isTF ? 1 : 2, attempts: 0, coins: q.coins, answer: ans, note: q.note, title: `${group}（${isTF ? "是非題" : "選擇題"}）` };
-      showModal(`${group}・${isTF ? "是非題 (+3)" : "選擇題 (+5)"}`, q.q, opts);
+      activeQuiz = { id: q.id, type, maxAttempts: isTF ? 1 : 2, attempts: 0, coins: q.coins, answer: isTF ? (q.answer ? "○ 正確" : "× 不正確") : q.answer, note: q.note, title: `${group}（${isTF ? "是非題" : "選擇題"}）` };
+      showModal(`${group}・${isTF ? "是非題 (+3)" : "選擇題 (+5)"}`, q.q, isTF ? ["○ 正確", "× 不正確"] : shuffle(q.options));
     }
     function showModal(tag, question, options) {
-      document.getElementById("m-tag").textContent = tag;
-      document.getElementById("m-q").textContent = question;
-      const list = document.getElementById("m-opts");
-      list.innerHTML = "";
-      options.forEach(opt => {
-        const b = document.createElement("button");
-        b.type = "button";
-        b.className = "opt-btn";
-        b.textContent = opt;
-        b.onclick = () => handleAnswer(opt, b);
-        list.appendChild(b);
-      });
-      const fb = document.getElementById("m-fb");
-      fb.className = "feedback-box"; fb.textContent = "";
+      document.getElementById("m-tag").textContent = tag; document.getElementById("m-q").textContent = question;
+      const list = document.getElementById("m-opts"); list.innerHTML = "";
+      options.forEach(opt => { const b = document.createElement("button"); b.type = "button"; b.className = "opt-btn"; b.textContent = opt; b.onclick = () => handleAnswer(opt, b); list.appendChild(b); });
+      const fb = document.getElementById("m-fb"); fb.className = "feedback-box"; fb.textContent = "";
       document.getElementById("m-close").style.display = "none";
       const prev = (state.tried && state.tried[activeQuiz.id]) || [];
       activeQuiz.attempts = prev.length;
       list.querySelectorAll(".opt-btn").forEach(b => { if (prev.includes(b.textContent)) { b.classList.add("wrong"); b.disabled = true; } });
-      const panel = document.getElementById("quiz-panel");
-      panel.classList.add("active");
-      document.getElementById("play-area").classList.add("answering");
-      panel.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      const panel = document.getElementById("quiz-panel"); panel.classList.add("active");
+      document.getElementById("play-area").classList.add("answering"); panel.scrollIntoView({ behavior: "smooth", block: "nearest" });
     }
     function handleAnswer(selected, btn) {
-      if (!activeQuiz) return;
-      activeQuiz.attempts++;
-      const fb = document.getElementById("m-fb");
-      const allBtns = document.querySelectorAll("#m-opts .opt-btn");
+      if (!activeQuiz) return; activeQuiz.attempts++;
+      const fb = document.getElementById("m-fb"), allBtns = document.querySelectorAll("#m-opts .opt-btn");
       if (selected === activeQuiz.answer) {
         const earned = activeQuiz.attempts === 1 ? activeQuiz.coins : Math.floor(activeQuiz.coins / 2);
-        btn.classList.add("correct");
-        allBtns.forEach(b => b.disabled = true);
+        btn.classList.add("correct"); allBtns.forEach(b => b.disabled = true);
         state.results[activeQuiz.id] = { title: activeQuiz.title, coins: earned, maxCoins: activeQuiz.coins, firstTry: activeQuiz.attempts === 1, done: true };
         saveState(); updateTopBar();
         fb.textContent = `${activeQuiz.attempts === 1 ? "🎉 一次就中！太神啦" : "👏 逆轉成功"}，天幣 +${earned}！${activeQuiz.note}`;
-        fb.className = "feedback-box show ok";
-        document.getElementById("m-close").style.display = "block";
-        showToast(`+${earned} 天幣！`);
-        refreshViews();
+        fb.className = "feedback-box show ok"; document.getElementById("m-close").style.display = "block"; showToast(`+${earned} 天幣！`); refreshViews();
       } else {
         btn.classList.add("wrong"); btn.disabled = true;
-        state.tried = state.tried || {};
-        (state.tried[activeQuiz.id] = state.tried[activeQuiz.id] || []).push(selected);
-        saveState();
+        state.tried = state.tried || {}; (state.tried[activeQuiz.id] = state.tried[activeQuiz.id] || []).push(selected); saveState();
         if (activeQuiz.attempts >= activeQuiz.maxAttempts) {
           allBtns.forEach(b => b.disabled = true);
           state.results[activeQuiz.id] = { title: activeQuiz.title, coins: 0, maxCoins: activeQuiz.coins, firstTry: false, done: true };
           saveState(); updateTopBar();
           fb.textContent = `😆 差一點！正解是「${activeQuiz.answer}」。${activeQuiz.note}`;
-          fb.className = "feedback-box show no";
-          document.getElementById("m-close").style.display = "block";
-          refreshViews();
+          fb.className = "feedback-box show no"; document.getElementById("m-close").style.display = "block"; refreshViews();
         } else {
-          fb.textContent = "🤔 哎呀，再想想！不扣分，第二次答對還有一半天幣。";
-          fb.className = "feedback-box show no";
+          fb.textContent = "🤔 哎呀，再想想！不扣分，第二次答對還有一半天幣。"; fb.className = "feedback-box show no";
         }
       }
     }
     function closeModal() {
       document.getElementById("quiz-panel").classList.remove("active");
       document.getElementById("play-area").classList.remove("answering");
-      if (activeStation) arriveStation(activeStation);
-      renderStage2();
-      activeQuiz = null;
+      if (activeStation) arriveStation(activeStation); renderStage2(); activeQuiz = null;
     }
-
     function goToResult() {
       if (busy()) return;
       state.seconds = Math.max(1, Math.round((Date.now() - (state.startTime || Date.now())) / 1000));
-      saveState();
-      const t = calcTotals();
+      saveState(); const t = calcTotals();
       document.getElementById("res-name").textContent = state.name;
       document.getElementById("res-s1").textContent = `${t.s1} / 84`;
       document.getElementById("res-s2").textContent = `${t.s2} / 130`;
       document.getElementById("res-first").textContent = `${t.firstTry} / 45`;
       document.getElementById("res-total").textContent = `${t.total} / 214`;
-      let title = "🌱 萌新小天使";
-      if (t.total >= 180) title = "👑 全能崇德志工王";
-      else if (t.total >= 130) title = "🔥 熱血服務達人";
-      else if (t.total >= 75) title = "✨ 潛力股志工";
-      document.getElementById("res-title").textContent = `稱號：${title}`;
+      document.getElementById("res-title").textContent = `稱號：${getTitle(t.total)}`;
 
-      const ledger = document.getElementById("ledger-list");
-      ledger.innerHTML = "";
+      const ledger = document.getElementById("ledger-list"); ledger.innerHTML = "";
       const keys = Object.keys(state.results);
       if (!keys.length) ledger.textContent = "尚未完成題目喔！";
       keys.forEach(k => {
-        const r = state.results[k];
-        const row = document.createElement("div");
-        row.className = "ledger-item";
-        row.innerHTML = `<span></span><strong></strong>`;
-        row.children[0].textContent = r.title;
-        row.children[1].textContent = `+${r.coins} 天幣`;
+        const r = state.results[k]; const row = document.createElement("div"); row.className = "ledger-item";
+        row.innerHTML = `<span></span><strong></strong>`; row.children[0].textContent = r.title; row.children[1].textContent = `+${r.coins} 天幣`;
         ledger.appendChild(row);
       });
-      renderRatings("after-rating", "after");
-      showScreen("screen-result");
-      sendToSheet(false);
+      renderRatings("after-rating", "after"); showScreen("screen-result");
+      if (keys.length > 0) sendToSheet(false);
+      else document.getElementById("sync-status").textContent = "尚未作答，完成反思後可按「送出反思與成績」。";
     }
     function submitReflection() {
       state.wish = document.getElementById("wish-select").value;
       if (!state.after) { alert("請先點選 1～5 分的課後自評喔！"); return; }
-      saveState();
-      sendToSheet(true);
+      saveState(); sendToSheet(true);
     }
     function sendToSheet(showAlert) {
-      const statusEl = document.getElementById("sync-status");
-      const retryBtn = document.getElementById("retry-btn");
+      const statusEl = document.getElementById("sync-status"), retryBtn = document.getElementById("retry-btn");
       if (!SCRIPT_URL) { statusEl.textContent = "本機模式。"; return; }
       const t = calcTotals();
-      statusEl.textContent = "正在同步至 Google Sheets...";
+      const payload = {
+        recordId: state.recordId, classCode: state.classCode || todayCode(), name: state.name,
+        coins: t.total, stage1: t.s1, stage2: t.s2, firstTry: t.firstTry, seconds: state.seconds,
+        before: state.before || "", after: state.after || "", wish: state.wish || "",
+        title: getTitle(t.total), details: `S1:${t.s1Done}/15,S2:${t.s2Done}/30`
+      };
+      statusEl.textContent = "正在同步至功德銀行 Google Sheets...";
       fetch(SCRIPT_URL, {
         method: "POST",
-        headers: { "Content-Type": "text/plain; charset=utf-8" },
-        body: JSON.stringify({
-          recordId: state.recordId, classCode: state.classCode, name: state.name,
-          coins: t.total, stage1: t.s1, stage2: t.s2, firstTry: t.firstTry, seconds: state.seconds,
-          before: state.before || "", after: state.after || "", wish: state.wish || ""
-        })
+        mode: "no-cors",
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify(payload)
       })
-        .then(r => r.json())
-        .then(res => {
-          if (res && res.ok) {
-            statusEl.textContent = "已同步至 Google Sheets！";
-            retryBtn.style.display = "none";
-            if (showAlert) showToast("反思與成績已送出！");
-          } else throw new Error();
+        .then(() => {
+          statusEl.textContent = "✅ 已送出至 Google Sheets（同紀錄會自動覆蓋更新）！";
+          retryBtn.style.display = "none";
+          if (showAlert) showToast("反思與成績已送出！");
         })
         .catch(() => {
-          statusEl.textContent = "傳送未完成，請點選重新傳送。";
+          statusEl.textContent = "⚠️ 傳送未完成，請點選重新傳送。";
           retryBtn.style.display = "block";
         });
     }
@@ -945,19 +742,14 @@
         location.reload();
       }
     }
-
     (function init() {
       loadState();
       document.getElementById("player-marker").innerHTML = `<circle cy="-6" r="36" fill="transparent"/><ellipse cy="20" rx="15" ry="4" fill="#000" opacity=".2"/><svg x="-22" y="-36" width="44" height="58" viewBox="0 0 100 132">${chibi({ style: "short", hair: "#6D4C41", shirt: "#FFD54F" })}</svg>`;
       const sel = document.getElementById("wish-select");
-      WISH_LIST.forEach(w => {
-        const o = document.createElement("option");
-        o.value = w; o.textContent = w; sel.appendChild(o);
-      });
+      WISH_LIST.forEach(w => { const o = document.createElement("option"); o.value = w; o.textContent = w; sel.appendChild(o); });
       if (state.wish) sel.value = state.wish;
       if (state.name) document.getElementById("input-name").value = state.name;
-      renderRatings("before-rating", "before");
-      updateTopBar();
+      renderRatings("before-rating", "before"); updateTopBar();
     })();
   </script>
 </body>
